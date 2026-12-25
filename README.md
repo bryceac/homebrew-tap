@@ -1,4 +1,4 @@
-# Bryceac Tap
+# Homebrew Tap
 
 ## How do I install packages?
 
