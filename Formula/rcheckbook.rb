@@ -1,6 +1,6 @@
 class Rcheckbook < Formula
   desc "CLI checkbook ledger application that can import bcheck and TSV files"
-  homepage "https://github.com/bryceac/rcheckbook"
+  homepage "https://rcheckbook.org"
   url "https://github.com/bryceac/rcheckbook/archive/refs/tags/v0.7.2.tar.gz"
   sha256 "4b2a0d3198c031ae90cc0dc00449c03f80b320253402ac4d6c557ec484f6f10b"
   license "MIT"
