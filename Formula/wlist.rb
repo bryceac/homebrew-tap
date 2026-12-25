@@ -12,6 +12,13 @@ class Wlist < Formula
 
   def install
     system "cargo", "install", "--root", prefix, "--path", "."
+    man1.install "man/wlist.1"
+    man1.install "man/wlist-add.1"
+    man1.install "man/wlist-delete.1"
+    man1.install "man/wlist-export.1"
+    man1.install "man/wlist-import.1"
+    man1.install "man/wlist-show.1"
+    man1.install "man/wlist-update.1"
   end
 
   test do
